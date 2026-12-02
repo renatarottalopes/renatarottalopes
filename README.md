@@ -31,6 +31,7 @@ design gets tested as a real, interactive experience and reaches engineering clo
 ### Featured work
 - 🛍️ [**rumera-shopify-cro**](https://github.com/renatarottalopes/rumera-shopify-cro) — Shopify CRO & storefront engineering: Liquid theme, GA4 instrumentation, coded decks, Python.
 - 💄 [**nuvi-beauty-shopify**](https://github.com/renatarottalopes/nuvi-beauty-shopify) — Shopify theme snippets (SEO/JSON-LD) + a Reels generator built in JS & Python.
+- 🎬 [**critica-livre-cinema**](https://github.com/renatarottalopes/critica-livre-cinema) — an Astro film-criticism library with dynamic routes, a Supabase schema, Netlify edge functions and a Node build pipeline.
 
 ### A bit more
 🌎 Based in Brazil · open to remote · 🗣️ Portuguese (native), English (advanced), Spanish (fluent)
